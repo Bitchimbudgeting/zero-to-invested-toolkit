@@ -1,536 +1,536 @@
 {
- "updatedAt": "2026-12-22T03:41:22.343Z",
+ "updatedAt": "2026-12-23T02:59:29.731Z",
  "quotes": {
   "AAPL": {
    "name": "Apple Inc.",
-   "price": 342.01001,
-   "change": 1.25829,
+   "price": 341.54001,
+   "change": -0.13742324,
    "low52": 243.42,
    "high52": 360.82999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "MSFT": {
    "name": "Microsoft Corporation Common Stock",
-   "price": 458.76001,
-   "change": 1.46191,
+   "price": 458.91,
+   "change": 0.032695504,
    "low52": 349.20001,
    "high52": 559.15002,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "TSLA": {
    "name": "Tesla, Inc.",
-   "price": 391.54001,
-   "change": -0.45508303,
+   "price": 392.16,
+   "change": 0.15834783,
    "low52": 297.38,
    "high52": 498.82999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "GOOGL": {
    "name": "Alphabet Inc. Class A Common Stock",
-   "price": 290.16,
-   "change": 2.71515,
+   "price": 289.92001,
+   "change": -0.082709619,
    "low52": 259,
    "high52": 408.60999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VOO": {
    "name": "Vanguard S&P 500 ETF",
-   "price": 672.5,
-   "change": 0.2683745,
+   "price": 669.94,
+   "change": -0.38066878,
    "low52": 578.46002,
    "high52": 718.46997,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SPY": {
    "name": "State Street SPDR S&P 500 ETF Trust",
-   "price": 731.47998,
-   "change": 0.56227962,
+   "price": 728.70001,
+   "change": -0.38004707,
    "low52": 629.28003,
    "high52": 781.62,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "QQQ": {
    "name": "Invesco QQQ Trust, Series 1",
-   "price": 677.98999,
-   "change": 0.013271252,
+   "price": 669.19,
+   "change": -1.29795,
    "low52": 555.59998,
    "high52": 762.85999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VTI": {
    "name": "Vanguard Total Stock Market ETF",
-   "price": 361.91,
-   "change": 0.58644134,
+   "price": 359.13,
+   "change": -0.76814643,
    "low52": 310.39999,
    "high52": 385.12,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHD": {
    "name": "Schwab U.S. Dividend Equity ETF",
-   "price": 34.19,
-   "change": 0,
+   "price": 34.34,
+   "change": 0.43872925,
    "low52": 27.28,
    "high52": 36.38,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "ARKK": {
    "name": "ARK Innovation ETF",
-   "price": 77.5,
-   "change": 1.043029,
+   "price": 75.71,
+   "change": -2.30968,
    "low52": 62.685,
    "high52": 94.82,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VYM": {
    "name": "Vanguard High Dividend Yield ETF",
-   "price": 158.55,
-   "change": 0.42437177,
+   "price": 158.7,
+   "change": 0.094603528,
    "low52": 143.31,
    "high52": 167.61,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VUG": {
    "name": "Vanguard Morningstar Growth ETF",
-   "price": 83.059998,
-   "change": 0.80096604,
+   "price": 82.12,
+   "change": -1.13171,
    "low52": 69.63333,
    "high52": 93,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VTV": {
    "name": "Vanguard Morningstar Value ETF",
-   "price": 220.71001,
-   "change": 0.29993349,
+   "price": 220.21001,
+   "change": -0.22654161,
    "low52": 190.47,
    "high52": 231.99001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "BND": {
    "name": "Vanguard Total Bond Market ETF",
-   "price": 70.72,
-   "change": -0.21165729,
+   "price": 70.74,
+   "change": 0.028275796,
    "low52": 69.65,
    "high52": 75.23,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VXUS": {
    "name": "Vanguard Total International Stock ETF",
-   "price": 77.59,
-   "change": 0.87103248,
+   "price": 77.55,
+   "change": -0.051544385,
    "low52": 74.3,
    "high52": 88.62,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "IVV": {
    "name": "iShares Core S&P 500 ETF",
-   "price": 734.26001,
-   "change": 0.6028587,
+   "price": 731.40002,
+   "change": -0.3895058,
    "low52": 632.14001,
    "high52": 785.030029,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "XLK": {
    "name": "State Street Technology Select Sector SPDR ETF",
-   "price": 168.59,
-   "change": 0.19016584,
+   "price": 164.74001,
+   "change": -2.28364,
    "low52": 126.68,
    "high52": 203.25,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "DIA": {
    "name": "State Street SPDR Dow Jones Industrial Average ETF Trust",
-   "price": 497.38,
-   "change": 0.41184006,
+   "price": 497.12,
+   "change": -0.052275878,
    "low52": 450.44,
    "high52": 546.75,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "IWM": {
    "name": "iShares Russell 2000 ETF",
-   "price": 267.59,
-   "change": 0.29234241,
+   "price": 265.57999,
+   "change": -0.75115281,
    "low52": 238.69,
    "high52": 305.17999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VNQ": {
    "name": "Vanguard Real Estate ETF",
-   "price": 95.44,
-   "change": -0.54188896,
+   "price": 96.059998,
+   "change": 0.64961767,
    "low52": 86.84,
    "high52": 101.8,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "AMZN": {
    "name": "Amazon.com Inc.",
-   "price": 269.62,
-   "change": 1.98199,
+   "price": 272.82999,
+   "change": 1.19056,
    "low52": 196,
    "high52": 287.20001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "META": {
    "name": "Meta Platforms Inc. Class A Common Stock",
-   "price": 722.48999,
-   "change": 1.40779,
+   "price": 732.039978,
+   "change": 1.32182,
    "low52": 520.26001,
    "high52": 779.82001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "NVDA": {
    "name": "NVIDIA Corporation",
-   "price": 141.44,
-   "change": 0.15578616,
+   "price": 134.92999,
+   "change": -4.60267,
    "low52": 118.25,
    "high52": 243.37,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "NFLX": {
    "name": "Netflix Inc.",
-   "price": 63.07,
-   "change": 2.50285,
+   "price": 63.2,
+   "change": 0.20612188,
    "low52": 56.56,
    "high52": 108.95,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "DIS": {
    "name": "The Walt Disney Company",
-   "price": 130.73,
-   "change": 1.2469,
+   "price": 132.14999,
+   "change": 1.086207,
    "low52": 92.19,
    "high52": 134.39,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "KO": {
    "name": "The Coca-Cola Company",
-   "price": 92.78,
-   "change": -0.64253426,
+   "price": 93.28,
+   "change": 0.53890925,
    "low52": 67.27,
    "high52": 100.56,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "PEP": {
    "name": "PepsiCo, Inc.",
-   "price": 136.83,
-   "change": -1.82248,
+   "price": 139.21001,
+   "change": 1.73939,
    "low52": 123.47,
    "high52": 171.48,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "JNJ": {
    "name": "Johnson & Johnson",
-   "price": 254.42999,
-   "change": 0.12592659,
+   "price": 254.42,
+   "change": -0.0039281952,
    "low52": 200.91,
    "high52": 290.25,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "PG": {
    "name": "The Procter & Gamble Company",
-   "price": 173.059998,
-   "change": -0.70002366,
+   "price": 173.94,
+   "change": 0.50849699,
    "low52": 137.62,
    "high52": 178.24001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "V": {
    "name": "Visa Inc. Class A",
-   "price": 432.70001,
-   "change": 1.048556,
+   "price": 438.72,
+   "change": 1.39126,
    "low52": 293.89001,
    "high52": 442.23001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "MA": {
    "name": "Mastercard Inc. Class A Common Stock",
-   "price": 658.98999,
-   "change": 0.63989043,
+   "price": 669.88,
+   "change": 1.65253,
    "low52": 464.51999,
    "high52": 682.15997,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
-   "price": 305.92999,
-   "change": 0.55878172,
+   "price": 307.5,
+   "change": 0.5131917,
    "low52": 279.10001,
    "high52": 366.5,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "BAC": {
    "name": "Bank of America Corporation",
-   "price": 46.9,
-   "change": 0.73024086,
+   "price": 46.53,
+   "change": -0.78891841,
    "low52": 43.55,
    "high52": 65.23,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "WMT": {
    "name": "Walmart Inc.",
-   "price": 121.66,
-   "change": -0.098534339,
+   "price": 122.94,
+   "change": 1.052111,
    "low52": 102.15,
    "high52": 135.16,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "HD": {
    "name": "The Home Depot, Inc.",
-   "price": 327.56,
-   "change": -1.39675,
+   "price": 330.44,
+   "change": 0.87922973,
    "low52": 277.14999,
    "high52": 397.63,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "COST": {
    "name": "Costco Wholesale Corp",
-   "price": 1030.56006,
-   "change": -1.00478,
+   "price": 1047.69995,
+   "change": 1.66316,
    "low52": 846.79999,
    "high52": 1123.67004,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "NKE": {
    "name": "Nike, Inc. Class B Common Stock",
-   "price": 32.39,
-   "change": 2.015746,
+   "price": 32.62,
+   "change": 0.71009431,
    "low52": 31.33,
    "high52": 68.49,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SBUX": {
    "name": "Starbucks Corp.",
-   "price": 103.44,
-   "change": -1.37299,
+   "price": 104.72,
+   "change": 1.23743,
    "low52": 83.019997,
    "high52": 112.12,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "MCD": {
    "name": "McDonald's Corporation",
-   "price": 281.54001,
-   "change": -0.37508759,
+   "price": 283.91,
+   "change": 0.84179692,
    "low52": 229.2,
    "high52": 341.75,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "ADBE": {
    "name": "Adobe Inc.",
-   "price": 202.61,
-   "change": -1.20922,
+   "price": 205.89,
+   "change": 1.61887,
    "low52": 190.12,
    "high52": 359.67001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "CRM": {
    "name": "Salesforce, Inc.",
-   "price": 155.35001,
-   "change": -1.46518,
+   "price": 154.69,
+   "change": -0.42484946,
    "low52": 146.32001,
    "high52": 269.10999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "PYPL": {
    "name": "PayPal Holdings, Inc.",
-   "price": 55.42,
-   "change": 0.090300231,
+   "price": 55.615,
+   "change": 0.35186488,
    "low52": 38.46,
    "high52": 62.73,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "INTC": {
    "name": "Intel Corporation",
-   "price": 59.2,
-   "change": 0.68027471,
+   "price": 56.87,
+   "change": -3.93581,
    "low52": 34.95,
    "high52": 142.35001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "AMD": {
    "name": "Advanced Micro Devices Inc.",
-   "price": 504.94,
-   "change": -1.54045,
+   "price": 475.64001,
+   "change": -5.80267,
    "low52": 188.22,
    "high52": 658.52002,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "BA": {
    "name": "The Boeing Company",
-   "price": 161.17999,
-   "change": 3.095815,
+   "price": 161.020004,
+   "change": -0.099260709,
    "low52": 147.97,
    "high52": 254.35001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "XOM": {
    "name": "ExxonMobil Holdings Corporation",
-   "price": 155.89999,
-   "change": 1.030391,
+   "price": 158.67,
+   "change": 1.77678,
    "low52": 117.34,
    "high52": 188.5,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "CVX": {
    "name": "Chevron Corporation",
-   "price": 204.28999,
-   "change": 1.85471,
+   "price": 208.28999,
+   "change": 1.958,
    "low52": 148.7,
    "high52": 236.48,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "PFE": {
    "name": "Pfizer Inc.",
-   "price": 26.11,
-   "change": 1.24079,
+   "price": 26.27,
+   "change": 0.61279143,
    "low52": 23.62,
    "high52": 31.44,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "ABBV": {
    "name": "AbbVie Inc.",
-   "price": 287.32999,
-   "change": 0.75743348,
+   "price": 288.17001,
+   "change": 0.29235614,
    "low52": 190.75,
    "high52": 302.98001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VZ": {
    "name": "Verizon Communications Inc.",
-   "price": 50.18,
-   "change": 0.13969207,
+   "price": 50.41,
+   "change": 0.45834903,
    "low52": 10.6,
    "high52": 51.68,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "O": {
    "name": "Realty Income Corp.",
-   "price": 58.23,
-   "change": 0.15479903,
+   "price": 58.9,
+   "change": 1.15061,
    "low52": 53.15,
    "high52": 67.94,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "PLD": {
    "name": "Prologis, Inc.",
-   "price": 128.75999,
-   "change": -0.077608337,
+   "price": 129.81,
+   "change": 0.81547305,
    "low52": 122.18,
    "high52": 153.35001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "AMT": {
    "name": "American Tower Corporation",
-   "price": 199.070007,
-   "change": 0.4085609,
+   "price": 200.66,
+   "change": 0.79871215,
    "low52": 160.059998,
    "high52": 202.5,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SPG": {
    "name": "Simon Property Group Inc.",
-   "price": 219.53,
-   "change": -0.95646072,
+   "price": 221.59,
+   "change": 0.93836723,
    "low52": 177.88,
    "high52": 238.5,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "EQIX": {
    "name": "Equinix, Inc.",
-   "price": 1055.02002,
-   "change": 0.067338913,
+   "price": 1054.42004,
+   "change": -0.056868645,
    "low52": 751.21997,
    "high52": 1128.68005,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "PSA": {
    "name": "Public Storage",
-   "price": 320.59,
-   "change": -1.067734,
+   "price": 323.23001,
+   "change": 0.82348628,
    "low52": 256.54001,
    "high52": 345.89001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "WELL": {
    "name": "Welltower Inc.",
-   "price": 255.56,
-   "change": 0.82455373,
+   "price": 258.64999,
+   "change": 1.20911,
    "low52": 181.47,
-   "high52": 258.29001,
+   "high52": 259.13501,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "DLR": {
    "name": "Digital Realty Trust Inc.",
-   "price": 172.42,
-   "change": -0.24877519,
+   "price": 171.11,
+   "change": -0.75977124,
    "low52": 149.95,
    "high52": 208.14,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VICI": {
    "name": "VICI Properties Inc.",
-   "price": 23.52,
-   "change": 0.17036165,
+   "price": 23.75,
+   "change": 0.97788919,
    "low52": 22.425,
    "high52": 30.485,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "FXAIX": {
    "name": "Fidelity 500 Index Fund",
@@ -543,12 +543,12 @@
   },
   "FZROX": {
    "name": "Fidelity ZERO Total Market Index Fund",
-   "price": 25.27,
-   "change": 1.4045,
+   "price": 25.43,
+   "change": 0.63316124,
    "low52": 22.040001,
    "high52": 27.27,
    "currency": "USD",
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-21"
   },
   "FSKAX": {
    "name": "Fidelity Total Market Index Fund",
@@ -561,399 +561,399 @@
   },
   "FTEC": {
    "name": "Fidelity MSCI Information Technology Index ETF",
-   "price": 260.82001,
-   "change": 0.3655721,
+   "price": 255.31,
+   "change": -2.11257,
    "low52": 198.17,
    "high52": 311.82999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "FDVV": {
    "name": "Fidelity High Dividend ETF",
-   "price": 59.14,
-   "change": 0.44157323,
+   "price": 59.16,
+   "change": 0.033818833,
    "low52": 53.77,
    "high52": 64.535,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "FREL": {
    "name": "Fidelity MSCI Real Estate Index ETF",
-   "price": 28.98,
-   "change": 0.31152701,
+   "price": 29.2,
+   "change": 0.75914846,
    "low52": 26.37,
    "high52": 30.92,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "FBND": {
    "name": "Fidelity Total Bond ETF",
-   "price": 43.89,
-   "change": -0.25000139,
+   "price": 43.92,
+   "change": 0.06834992,
    "low52": 43.11,
    "high52": 46.68,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHB": {
    "name": "Schwab U.S. Broad Market ETF",
-   "price": 28.19,
-   "change": 0.53494869,
+   "price": 28.059999,
+   "change": -0.46116022,
    "low52": 24.28,
    "high52": 30.15,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHX": {
    "name": "Schwab U.S. Large-Cap ETF",
-   "price": 28.84,
-   "change": 0.52282892,
+   "price": 28.73,
+   "change": -0.38141682,
    "low52": 24.81,
    "high52": 30.79,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHG": {
    "name": "Schwab U.S. Large-Cap Growth ETF",
-   "price": 33.53,
-   "change": 0.90279639,
+   "price": 33.22,
+   "change": -0.92453794,
    "low52": 27.96,
    "high52": 37.099998,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHV": {
    "name": "Schwab U.S. Large-Cap Value ETF",
-   "price": 33.47,
-   "change": 0.23959818,
+   "price": 33.52,
+   "change": 0.14938523,
    "low52": 29.56,
    "high52": 35.49,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHF": {
    "name": "Schwab International Equity ETF",
-   "price": 25.3,
-   "change": 0.99800402,
+   "price": 25.37,
+   "change": 0.27668618,
    "low52": 23.85,
    "high52": 28.69,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHA": {
    "name": "Schwab U.S. Small-Cap ETF",
-   "price": 31.79,
-   "change": 0.31555816,
+   "price": 31.59,
+   "change": -0.62913104,
    "low52": 27.94,
    "high52": 36.2,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SCHM": {
    "name": "Schwab U.S. Mid-Cap ETF",
-   "price": 34.21,
-   "change": 0.35200625,
+   "price": 34.07,
+   "change": -0.40923529,
    "low52": 29.84,
    "high52": 36.92,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SOXX": {
    "name": "iShares Semiconductor ETF",
-   "price": 147.52,
-   "change": -0.820224,
+   "price": 140.61,
+   "change": -4.68411,
    "low52": 100.37,
    "high52": 218.64999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SMH": {
    "name": "VanEck Semiconductor ETF",
-   "price": 465.92999,
-   "change": -0.99445248,
+   "price": 443.85001,
+   "change": -4.73891,
    "low52": 357.76999,
    "high52": 671.83002,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "UNH": {
    "name": "UnitedHealth Group Inc.",
-   "price": 348.73001,
-   "change": 0.41753404,
+   "price": 344.10999,
+   "change": -1.32481,
    "low52": 255.97,
    "high52": 461.62,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "LLY": {
    "name": "Eli Lilly and Company",
-   "price": 1314.46997,
-   "change": -0.04030641,
+   "price": 1321.71997,
+   "change": 0.55155311,
    "low52": 850.51001,
    "high52": 1475.25,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "TSM": {
    "name": "Taiwan Semiconductor Manufacturing Company Ltd. ADR",
-   "price": 358.040009,
-   "change": 0.83929787,
+   "price": 347.089996,
+   "change": -3.058321,
    "low52": 291.20999,
    "high52": 487.47,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "ORCL": {
    "name": "Oracle Corporation",
-   "price": 120.98,
-   "change": 0.43168212,
+   "price": 118.059998,
+   "change": -2.41363,
    "low52": 92.27,
    "high52": 250.25,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "IBM": {
    "name": "International Business Machines Corporation",
-   "price": 281.44,
-   "change": 1.75718,
+   "price": 280.76001,
+   "change": -0.24161195,
    "low52": 199.19,
    "high52": 332.45999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "GE": {
    "name": "General Electric Company",
-   "price": 349.22,
-   "change": 2.88122,
+   "price": 347.91,
+   "change": -0.375121,
    "low52": 268.91,
    "high52": 388.84,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "CAT": {
    "name": "Caterpillar Inc.",
-   "price": 581.44,
-   "change": 1.80876,
+   "price": 574.32001,
+   "change": -1.22455,
    "low52": 508.10999,
    "high52": 1073.45996,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "DE": {
    "name": "Deere & Company",
-   "price": 627.039978,
-   "change": 0.69211339,
+   "price": 630.77002,
+   "change": 0.59486502,
    "low52": 458.92001,
    "high52": 721.21997,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "LOW": {
    "name": "Lowe's Companies, Inc.",
-   "price": 215.67999,
-   "change": -1.15491,
+   "price": 216.64,
+   "change": 0.44510699,
    "low52": 178.45,
    "high52": 293.059998,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "TGT": {
    "name": "Target Corp.",
-   "price": 159.19,
-   "change": -4.57951,
+   "price": 160.64,
+   "change": 0.9108593,
    "low52": 93.77,
    "high52": 180.86,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "CMG": {
    "name": "Chipotle Mexican Grill, Inc.",
-   "price": 36.080002,
-   "change": 0.97957541,
+   "price": 36.81,
+   "change": 2.02328,
    "low52": 27.31,
    "high52": 41.42,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "UBER": {
    "name": "Uber Technologies Inc.",
-   "price": 60.42,
-   "change": 0.98612121,
+   "price": 60.92,
+   "change": 0.82754057,
    "low52": 56.13,
    "high52": 88.24,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SHOP": {
    "name": "Shopify Inc.",
-   "price": 173.64999,
-   "change": 4.7915,
+   "price": 176.0099945,
+   "change": 1.35906,
    "low52": 94,
    "high52": 180.88,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SQ": {
    "name": "Block, Inc.",
-   "price": 73.52,
-   "change": -0.44685422,
+   "price": 74.27,
+   "change": 1.020131,
    "low52": 48.21,
    "high52": 89.395,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SNOW": {
    "name": "Snowflake Inc. Common Stock",
-   "price": 296.92001,
-   "change": 0.69180972,
+   "price": 294.59,
+   "change": -0.78472888,
    "low52": 118.3,
    "high52": 384.56,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "PLTR": {
    "name": "Palantir Technologies Inc. Class A Common Stock",
-   "price": 207.039993,
-   "change": 1.36101,
+   "price": 205.75,
+   "change": -0.62306478,
    "low52": 106.37,
    "high52": 212.94,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "RIVN": {
    "name": "Rivian Automotive, Inc. Class A",
-   "price": 13.86,
-   "change": 10.26253,
+   "price": 13.14,
+   "change": -5.1948,
    "low52": 10.284,
    "high52": 22.69,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "F": {
    "name": "Ford Motor Co.",
-   "price": 12.5,
-   "change": 5.39629,
+   "price": 12.52,
+   "change": 0.16000366,
    "low52": 11.05,
    "high52": 17.78,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "GM": {
    "name": "General Motors Co.",
-   "price": 91.43,
-   "change": 7.43831,
+   "price": 89.3,
+   "change": -2.32965,
    "low52": 70.43,
    "high52": 93.7,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "TMUS": {
    "name": "T-Mobile US Inc.",
-   "price": 168.55,
-   "change": 2.17628,
+   "price": 169.044998,
+   "change": 0.2936785,
    "low52": 143.75,
    "high52": 224.75,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "QCOM": {
    "name": "QUALCOMM Incorporated",
-   "price": 165.14999,
-   "change": -2.1913,
+   "price": 161.78999,
+   "change": -2.034515,
    "low52": 121.99,
    "high52": 259.92001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "TXN": {
    "name": "Texas Instruments Incorporated",
-   "price": 299.029999,
-   "change": -0.29009508,
+   "price": 291.85999,
+   "change": -2.39776,
    "low52": 173.44,
    "high52": 334.029999,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "MU": {
    "name": "Micron Technology Inc.",
-   "price": 800,
-   "change": -0.78995934,
+   "price": 773.91498,
+   "change": -3.26063,
    "low52": 268.29001,
    "high52": 1255,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "BRK.B": {
    "name": "Berkshire Hathaway Inc. Class B",
-   "price": 577.73999,
-   "change": 0.2724903,
+   "price": 584.16998,
+   "change": 1.11296,
    "low52": 464.01001,
    "high52": 596.91998,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VT": {
    "name": "Vanguard Total World Stock ETF",
-   "price": 149.3,
-   "change": 0.71505499,
+   "price": 148.8,
+   "change": -0.33489618,
    "low52": 133.64999,
    "high52": 162.71001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VEA": {
    "name": "Vanguard FTSE Developed Markets ETF",
-   "price": 65.33,
-   "change": 1.020572,
+   "price": 65.45,
+   "change": 0.18367536,
    "low52": 61.68,
    "high52": 74.040001,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VWO": {
    "name": "Vanguard FTSE Emerging Markets ETF",
-   "price": 52.92,
-   "change": 0.53191258,
+   "price": 52.35,
+   "change": -1.077097,
    "low52": 50.5,
    "high52": 61.54,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "price": 95.33,
-   "change": -0.21980226,
+   "change": 0,
    "low52": 93.84,
    "high52": 101.46,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "SPYM": {
    "name": "State Street SPDR Portfolio S&P 500 ETF",
-   "price": 86.059998,
-   "change": 0.59613616,
+   "price": 85.73,
+   "change": -0.38344668,
    "low52": 74.059998,
    "high52": 92,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VIG": {
    "name": "Vanguard Dividend Appreciation ETF",
-   "price": 241.39,
-   "change": -0.21082866,
+   "price": 241.48,
+   "change": 0.037282546,
    "low52": 210.0099945,
    "high52": 253.75,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "VGT": {
    "name": "Vanguard Information Technology ETF",
-   "price": 109.47,
-   "change": 0.37594322,
+   "price": 107.13,
+   "change": -2.13758,
    "low52": 83.089996,
    "high52": 130.66,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "FTIHX": {
    "name": "Fidelity Total International Index Fund",
@@ -966,21 +966,21 @@
   },
   "JEPQ": {
    "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-   "price": 55.3,
-   "change": 0.38119275,
+   "price": 54.92,
+   "change": -0.68716288,
    "low52": 50.525,
    "high52": 61.72,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   "QQQM": {
    "name": "Invesco NASDAQ 100 ETF",
-   "price": 279.20999,
-   "change": 0.05733871,
+   "price": 275.60999,
+   "change": -1.28935,
    "low52": 228.75,
    "high52": 314.11499,
    "currency": "USD",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   }
  }
 }
