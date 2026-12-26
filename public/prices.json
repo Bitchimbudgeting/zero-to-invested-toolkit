@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:56:50.193Z",
+ "updatedAt": "2026-12-26T02:44:57.126Z",
  "quotes": {
   "AAPL": {
    "name": "Apple",
@@ -222,7 +222,7 @@
    "price": 136.27,
    "change": 0.98562458,
    "low52": 92.19,
-   "high52": 136.63499,
+   "high52": 136.64,
    "currency": "USD",
    "asOf": "2026-12-24"
   },
@@ -267,7 +267,7 @@
    "price": 447.41,
    "change": 1.50876,
    "low52": 293.89001,
-   "high52": 447.45001,
+   "high52": 447.54001,
    "currency": "USD",
    "asOf": "2026-12-24"
   },
@@ -534,30 +534,30 @@
   },
   "FXAIX": {
    "name": "Fidelity 500 Index Fund",
-   "price": 256.17001,
-   "change": 0.82654624,
+   "price": 258.01001,
+   "change": 0.71827155,
    "low52": 220.95,
    "high52": 271.69,
    "currency": "USD",
-   "asOf": "2026-12-23"
+   "asOf": "2026-12-24"
   },
   "FZROX": {
    "name": "Fidelity ZERO Total Market Index Fund",
-   "price": 25.52,
-   "change": 0.78989244,
+   "price": 25.7,
+   "change": 0.70533034,
    "low52": 22.040001,
    "high52": 27.27,
    "currency": "USD",
-   "asOf": "2026-12-23"
+   "asOf": "2026-12-24"
   },
   "FSKAX": {
    "name": "Fidelity Total Market Index Fund",
-   "price": 201.64,
-   "change": 0.84016434,
+   "price": 203.050003,
+   "change": 0.69926784,
    "low52": 174.2,
    "high52": 215.28999,
    "currency": "USD",
-   "asOf": "2026-12-23"
+   "asOf": "2026-12-24"
   },
   "FTEC": {
    "name": "Fidelity MSCI Information Technology Index ETF",
@@ -957,12 +957,12 @@
   },
   "FTIHX": {
    "name": "Fidelity Total International Index Fund",
-   "price": 17.97,
-   "change": 0.61589417,
+   "price": 18.049999,
+   "change": 0.44518601,
    "low52": 17.12,
    "high52": 20.4,
    "currency": "USD",
-   "asOf": "2026-12-23"
+   "asOf": "2026-12-24"
   },
   "JEPQ": {
    "name": "JPMorgan Nasdaq Equity Premium Income ETF",
